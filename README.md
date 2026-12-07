@@ -10,6 +10,7 @@ This repository contains short MATLAB simulations designed to help students conn
 | --- | --- |
 | [01 — Neural Plasticity](01-neural-plasticity/) | Hebbian learning; paired/unpaired activity; systematic parameter sweep |
 | [02 — Artificial Neural Networks](02-Artificial-Neural-Networks/) | Parallel MATLAB and Python demos: one neuron, noisy sensory decision learning, XOR and hidden layers; lecture PDF and LaTeX |
+| [03 — Receptive Fields](03-receptive-fields/) | Centre–surround receptive fields, V1 orientation tuning, simple/complex cell models, MT motion tuning, and auditory selectivity | MATLAB, Python, example figures, and student exercises |
 
 Additional topics may be added during the course.
 

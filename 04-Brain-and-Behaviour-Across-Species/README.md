@@ -2,7 +2,7 @@
 
 ## Start here
 
-1. Open `lecture/Brain_and_Behaviour_Across_Species_25_slides.pptx` (contains speaker notes).
+1. Open `lecture/Brain_and_Behaviour_Across_Species_25_slides.pptx`.
 2. **Live demo (slide 5):** run `matlab/adaptation_demo.m` or `python/adaptation_demo.py`.
 3. **Allometry (slide 7):** use `matlab/allometry_demo.m` or `python/allometry_demo.py` (optional live demo).
 4. **Extra exercise:** `matlab/specialisation_demo.m` or `python/specialisation_demo.py` (not required in class).

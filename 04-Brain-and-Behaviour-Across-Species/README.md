@@ -1,8 +1,5 @@
 # Brain and Behaviour in Different Species
 
-**Introduction to Neuroscience — two 50-minute sessions**  
-Teaching resources: a 25-slide PowerPoint, MATLAB and Python demonstrations, and classroom exercises.
-
 ## Start here
 
 1. Open `lecture/Brain_and_Behaviour_Across_Species_25_slides.pptx` (contains speaker notes).
